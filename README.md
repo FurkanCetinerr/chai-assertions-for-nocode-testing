@@ -58,4 +58,11 @@ Bu tablonun bir no-code arayüz bileşeninde (UI) arka planda nasıl tutulabilec
 ```
 
 ---
-*Bu döküman, QA otomasyon süreçlerini standartlaştırmak ve test ekipleri için ortak bir dil oluşturmak amacıyla hazırlanmıştır. Yeni assertion eşleştirmeleri için Pull Request (PR) gönderebilirsiniz.*
+
+## 👨‍💻 Yazar (Author)
+**Furkan Çetiner**
+- GitHub: [@FurkanCetinerr](https://github.com/FurkanCetinerr)
+- *Bu çalışma, Tigris Test A.Ş. bünyesinde gerçekleştirilen uzun dönem staj programı kapsamında, QA test otomasyon süreçlerini standartlaştırmak ve test ekipleri için ortak bir dil oluşturmak amacıyla hazırlanmıştır. Yeni assertion eşleştirmeleri için Pull Request (PR) gönderebilirsiniz.*
+
+## 📄 Lisans (License)
+Bu proje **MIT Lisansı** ile lisanslanmıştır. Daha fazla bilgi için `LICENSE` dosyasına göz atabilirsiniz. İstediğiniz gibi alıp kendi no-code araçlarınızda kullanabilirsiniz.
